@@ -1,8 +1,10 @@
 When we reach the letters quoted in text, code as follows, using the TEI `<floatingText>` element:
 
 `<cl xml:id="M1_c213">y fizo una carta que dezía.</cl>`
- `<floatingText>`
-      `<body>`
+ 
+`<floatingText>`
+
+`<body>`
 
          `<p><cl xml:id="M1_c214">Este es <persName>Amadís Sin Tiempo</persName>`
              `hijo de rey:</cl></p>`
