@@ -4,11 +4,11 @@ When we reach the letters quoted in text, code as follows, using the TEI `<float
 
  `<floatingText>`
       
-        `<body>`
+        <body>
 
-         `<p><cl xml:id="M1_c214">Este es <persName>Amadís Sin Tiempo</persName>`
-             `hijo de rey:</cl></p>`
-       `</body>`
+         <p><cl xml:id="M1_c214">Este es <persName>Amadís Sin Tiempo</persName>
+             hijo de rey:</cl></p>
+       </body>
  `</floatingText>`
 
 `<cl xml:id="M1_c215">y sin tiempo dezía ella porque creía que luego sería muerto:</cl>`
