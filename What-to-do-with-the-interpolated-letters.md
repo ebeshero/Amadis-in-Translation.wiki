@@ -1,4 +1,4 @@
-When we reach the letters quoted in text, code as follows, using the TEI `<floatingText>` element, holding its own <body> element inside:
+When we reach the letters quoted in text, code as follows, using the TEI `<floatingText>` element, holding its own `<body>` element inside:
 
 `<cl xml:id="M1_c213">y fizo una carta que dezía.</cl>`
 
