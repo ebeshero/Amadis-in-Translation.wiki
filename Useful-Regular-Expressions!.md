@@ -22,4 +22,5 @@ Useful RegX
 
 
 Other things to remember: When there is a new clause that begins with a capital letter but punctuation is absent.
+
     Clause.....ends<choice><sic></sic><corr>.<corr></choice></cl><cl>New clause here....
