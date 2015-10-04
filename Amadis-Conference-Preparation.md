@@ -27,5 +27,9 @@ Issue in translation theory = word-for-word vs. sense-for-sense. Ours is closer 
 *feature examples from two or three key, juicy passages: side-by-side views on web*
 
 3. How did we apply TEI markup to study this act of translation and/or adaptation?
+`<cl>` markup of Montalvo: How we applied it, and why we decided to make these sequential sibling elements, and not nested. NOT always literal clauses. Complexities of Montalvo chunking plus the need to map LOCATIONS in the text, giving each a distinct xml:id so that we can reference that id in our coding of Southey's translation.
+
+*visual of code: probably side-by-side of Southey and Montalvo, PLUS the TEI code that does it*
+
 
 
