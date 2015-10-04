@@ -20,6 +20,9 @@ Issue in translation theory = word-for-word vs. sense-for-sense. Ours is closer 
 
 *show page images* 
 
+**Our Editorial Declaration**
+* show on screen and discuss our decisions. *
+
 2. Our specific project: Why work on Montalvo and Southey?
 --Why is Southey's translation interesting?
 --compression, omissions, and leveling the narrative. Additions and changes to the speech acts: alterations of direct to indirect discourse, AND vice versa.
