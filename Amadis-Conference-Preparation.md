@@ -16,6 +16,8 @@ IS this a translation or a creative adaptation? It's something of BOTH.
 TERMS OF THE DEBATE: "Bad Translation" or "Cultural Adaptation"?
 Translation theory is limited in its grasp of cultural adaptation!
 
+Issue in translation theory = word-for-word vs. sense-for-sense. Ours is closer to sense for sense WITH interest in omissions and additions. 
+
 *show page images* 
 
 2. Our specific project: Why work on Montalvo and Southey?
@@ -24,6 +26,6 @@ Translation theory is limited in its grasp of cultural adaptation!
 
 *feature examples from two or three key, juicy passages: side-by-side views on web*
 
-3. How did we apply TEI markup to study this translation? 
-Discuss how we "chunked" the text: Issue in translation theory = word-for-word vs. sense-for-sense. Ours is closer to sense for sense WITH interest in omissions and additions. 
+3. How did we apply TEI markup to study this act of translation and/or adaptation?
+
 
