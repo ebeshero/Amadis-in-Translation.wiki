@@ -11,6 +11,7 @@ Typical pejorative terms for this:
 * "unfaithful" 
 
 Actually it's not so terrible--it might be a GOOD way to translate, to reproduce this romance adapted to a specific culture.
+IS this a translation or a creative adaptation? It's something of BOTH.
 
 *show page images* 
 
@@ -21,5 +22,5 @@ Actually it's not so terrible--it might be a GOOD way to translate, to reproduce
 *feature examples from two or three key, juicy passages: side-by-side views on web*
 
 3. How did we apply TEI markup to study this translation? 
-Discuss how we "chunked" the text: Issue in translation theory = word-for-word vs. sense-for-sense. Ours is closer to sense for sense WITH interest in omissions and additions. IS this a translation or a creative adaptation? 
+Discuss how we "chunked" the text: Issue in translation theory = word-for-word vs. sense-for-sense. Ours is closer to sense for sense WITH interest in omissions and additions. 
 
