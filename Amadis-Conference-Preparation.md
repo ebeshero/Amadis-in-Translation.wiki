@@ -27,9 +27,16 @@ Issue in translation theory = word-for-word vs. sense-for-sense. Ours is closer 
 *feature examples from two or three key, juicy passages: side-by-side views on web*
 
 3. How did we apply TEI markup to study this act of translation and/or adaptation?
-`<cl>` markup of Montalvo: How we applied it, and why we decided to make these sequential sibling elements, and not nested. NOT always literal clauses. Complexities of Montalvo chunking plus the need to map LOCATIONS in the text, giving each a distinct xml:id so that we can reference that id in our coding of Southey's translation.
+**`<cl>` markup** of Montalvo: How we applied it, and why we decided to make these sequential sibling elements, and not nested. NOT always literal clauses: `<cl>` as "clause-like unit". Complexities of Montalvo chunking plus the need to map LOCATIONS in the text, giving each a distinct xml:id so that we can reference that id in our coding of Southey's translation.
+
+** Presence of pseudo-markup ** in Montalvo: *Show images.* Discuss how we used these to signal clause-like breaks and what kinds of things they designate. 
 
 *visual of code: probably side-by-side of Southey and Montalvo, PLUS the TEI code that does it*
+
+**`<s>` elements ** in Southey and **`<p>` elements**: Southey's structure is mostly his own. He adds paragraphs and creates English sentences. Speak to Southey's editorial work on punctuation and grammar. [Stacey]
+We don't use @ref attributes on the `<s>` elements because we don't expect there to be a one-to-one correspondence between sentences and the "clause-like" groupings of Montalvo. 
+
+
 
 
 
