@@ -21,7 +21,7 @@ Issue in translation theory = word-for-word vs. sense-for-sense. Ours is closer 
 *show page images* 
 
 **Our Editorial Declaration**
-* show on screen and discuss our decisions. *
+*show on screen and discuss our decisions.*
 
 2. Our specific project: Why work on Montalvo and Southey?
 --Why is Southey's translation interesting?
