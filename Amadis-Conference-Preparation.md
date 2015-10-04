@@ -13,6 +13,9 @@ Typical pejorative terms for this:
 Actually it's not so terrible--it might be a GOOD way to translate, to reproduce this romance adapted to a specific culture.
 IS this a translation or a creative adaptation? It's something of BOTH.
 
+TERMS OF THE DEBATE: "Bad Translation" or "Cultural Adaptation"?
+Translation theory is limited in its grasp of cultural adaptation!
+
 *show page images* 
 
 2. Our specific project: Why work on Montalvo and Southey?
