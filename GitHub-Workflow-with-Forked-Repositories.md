@@ -14,3 +14,5 @@ git fetch upstream -v : fetching any changes made in upstream repo. this stores 
 git merge upstream/master : merges fork with branch made from the fetched upstream changes
 
 git push : pushed changes to local origin (forked repository)
+
+See our GitHub tutorial: http://newtfire.org/dh/explainGitShell.html
